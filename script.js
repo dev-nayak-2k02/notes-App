@@ -35,14 +35,12 @@ function textBoxCreator() {
   noteContainer.appendChild(note);
 }
 
-console.log(localStorage.getItem('notes'))
-
 //.notes-container
-noteContainer.addEventListener('input', (element)=>{
-    if (element.target.matches("[contenteditable='true']")) {
-        console.log(element.target.innerText);
-    }
-})
+// noteContainer.addEventListener('input', (element)=>{
+//     if (element.target.matches("[contenteditable='true']")) {
+//         console.log(element.target.innerText);
+//     }
+// })
 
 //click button to get new textaArea
 createBtn.addEventListener("click", (event) => {
